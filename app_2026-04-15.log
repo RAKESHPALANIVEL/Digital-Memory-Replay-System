@@ -1,0 +1,118 @@
+[2026-04-15 14:28:31] modules.detection - INFO: No YOLO weights found. Using rule-based detection (works without GPU).
+[2026-04-15 14:28:31] modules.prediction - WARNING: Model files not found. Run: python models/train_accident.py
+[2026-04-15 14:28:31] modules.prediction - WARNING: Using statistical fallback for predictions.
+[2026-04-15 14:28:31] alerts.alert_manager - INFO: Setting up alert channels...
+[2026-04-15 14:28:36] alerts.iot_alert - WARNING: MQTT broker not running at localhost:1883. IoT alerts disabled.
+[2026-04-15 14:28:36] database.db_manager - INFO: Connected to MongoDB: mongodb://localhost:27017
+[2026-04-15 14:28:41] utils.helpers - INFO: Nearest station: Central Fire Station (0.0 km)
+[2026-04-15 14:28:41] modules.decision_engine - INFO: INCIDENT CREATED | Type: fire | Severity: MEDIUM | Zone: Main Market | Score: 0.537 | Channels: ['dashboard', 'email']
+[2026-04-15 14:28:41] database.db_manager - INFO: Saved incident to MongoDB: INC_1776243521382
+[2026-04-15 14:28:41] alerts.alert_manager - INFO: Dispatching alerts | Severity: MEDIUM | Channels: ['dashboard', 'email'] | Zone: Main Market
+[2026-04-15 14:28:41] alerts.email_alert - WARNING: Email credentials missing. Email not sent. (Check .env file)
+[2026-04-15 14:28:41] alerts.alert_manager - INFO: Alert dispatch complete | 1/2 channels successful | Latency: 0.7ms
+[2026-04-15 14:28:59] modules.decision_engine - INFO: Zone zone_1 in cooldown (18s / 300s). Suppressing medium alert.
+[2026-04-15 14:29:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (20s / 300s). Suppressing medium alert.
+[2026-04-15 14:29:31] __main__ - INFO: Starting FastAPI server on http://localhost:8000
+[2026-04-15 14:29:31] __main__ - INFO: API docs available at: http://localhost:8000/docs
+[2026-04-15 14:29:31] __main__ - INFO: Starting Smart City Emergency API...
+[2026-04-15 14:29:31] modules.detection - INFO: No YOLO weights found. Using rule-based detection (works without GPU).
+[2026-04-15 14:29:31] modules.prediction - WARNING: Model files not found. Run: python models/train_accident.py
+[2026-04-15 14:29:31] modules.prediction - WARNING: Using statistical fallback for predictions.
+[2026-04-15 14:29:31] alerts.alert_manager - INFO: Setting up alert channels...
+[2026-04-15 14:29:36] alerts.iot_alert - WARNING: MQTT broker not running at localhost:1883. IoT alerts disabled.
+[2026-04-15 14:29:36] database.db_manager - INFO: Connected to MongoDB: mongodb://localhost:27017
+[2026-04-15 14:29:36] __main__ - INFO: All modules loaded. API ready.
+[2026-04-15 14:30:31] modules.decision_engine - INFO: Zone zone_1 in cooldown (110s / 300s). Suppressing medium alert.
+[2026-04-15 14:30:34] modules.decision_engine - INFO: Zone zone_1 in cooldown (113s / 300s). Suppressing medium alert.
+[2026-04-15 14:31:13] modules.decision_engine - INFO: Zone zone_1 in cooldown (152s / 300s). Suppressing medium alert.
+[2026-04-15 14:32:43] modules.decision_engine - INFO: Zone zone_1 in cooldown (241s / 300s). Suppressing medium alert.
+[2026-04-15 14:32:44] modules.decision_engine - INFO: Zone zone_1 in cooldown (243s / 300s). Suppressing medium alert.
+[2026-04-15 14:32:46] modules.decision_engine - INFO: Zone zone_1 in cooldown (245s / 300s). Suppressing medium alert.
+[2026-04-15 14:32:47] modules.decision_engine - INFO: Zone zone_1 in cooldown (246s / 300s). Suppressing medium alert.
+[2026-04-15 14:37:22] __main__ - INFO: Starting FastAPI server on http://localhost:8000
+[2026-04-15 14:37:22] __main__ - INFO: API docs available at: http://localhost:8000/docs
+[2026-04-15 14:37:23] __main__ - INFO: Starting Smart City Emergency API...
+[2026-04-15 14:37:23] modules.detection - INFO: No YOLO weights found. Using rule-based detection (works without GPU).
+[2026-04-15 14:37:23] modules.prediction - WARNING: Model files not found. Run: python models/train_accident.py
+[2026-04-15 14:37:23] modules.prediction - WARNING: Using statistical fallback for predictions.
+[2026-04-15 14:37:23] alerts.alert_manager - INFO: Setting up alert channels...
+[2026-04-15 14:37:27] alerts.iot_alert - WARNING: MQTT broker not running at localhost:1883. IoT alerts disabled.
+[2026-04-15 14:37:28] database.db_manager - INFO: Connected to MongoDB: mongodb://localhost:27017
+[2026-04-15 14:37:28] __main__ - INFO: All modules loaded. API ready.
+[2026-04-15 14:37:56] modules.detection - INFO: No YOLO weights found. Using rule-based detection (works without GPU).
+[2026-04-15 14:37:56] modules.prediction - WARNING: Model files not found. Run: python models/train_accident.py
+[2026-04-15 14:37:56] modules.prediction - WARNING: Using statistical fallback for predictions.
+[2026-04-15 14:37:56] alerts.alert_manager - INFO: Setting up alert channels...
+[2026-04-15 14:38:00] alerts.iot_alert - WARNING: MQTT broker not running at localhost:1883. IoT alerts disabled.
+[2026-04-15 14:38:00] database.db_manager - INFO: Connected to MongoDB: mongodb://localhost:27017
+[2026-04-15 14:38:20] utils.helpers - INFO: Nearest station: Central Fire Station (0.0 km)
+[2026-04-15 14:38:20] modules.decision_engine - INFO: INCIDENT CREATED | Type: violence | Severity: MEDIUM | Zone: Main Market | Score: 0.435 | Channels: ['dashboard', 'email']
+[2026-04-15 14:38:20] database.db_manager - INFO: Saved incident to MongoDB: INC_1776244100719
+[2026-04-15 14:38:20] alerts.alert_manager - INFO: Dispatching alerts | Severity: MEDIUM | Channels: ['dashboard', 'email'] | Zone: Main Market
+[2026-04-15 14:38:20] alerts.email_alert - WARNING: Email credentials missing. Email not sent. (Check .env file)
+[2026-04-15 14:38:20] alerts.alert_manager - INFO: Alert dispatch complete | 1/2 channels successful | Latency: 1.0ms
+[2026-04-15 14:38:34] modules.decision_engine - INFO: Zone zone_1 in cooldown (13s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:42] modules.decision_engine - INFO: Zone zone_1 in cooldown (22s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:52] modules.decision_engine - INFO: Zone zone_1 in cooldown (32s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (32s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (32s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (32s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (32s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (33s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:54] modules.decision_engine - INFO: Zone zone_1 in cooldown (34s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:55] modules.decision_engine - INFO: Zone zone_1 in cooldown (34s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:55] modules.decision_engine - INFO: Zone zone_1 in cooldown (34s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:55] modules.decision_engine - INFO: Zone zone_1 in cooldown (34s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:55] modules.decision_engine - INFO: Zone zone_1 in cooldown (35s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:57] modules.decision_engine - INFO: Zone zone_1 in cooldown (36s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:57] modules.decision_engine - INFO: Zone zone_1 in cooldown (36s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:57] modules.decision_engine - INFO: Zone zone_1 in cooldown (37s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:58] modules.decision_engine - INFO: Zone zone_1 in cooldown (37s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:58] modules.decision_engine - INFO: Zone zone_1 in cooldown (37s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:58] modules.decision_engine - INFO: Zone zone_1 in cooldown (37s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:58] modules.decision_engine - INFO: Zone zone_1 in cooldown (38s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:58] modules.decision_engine - INFO: Zone zone_1 in cooldown (38s / 300s). Suppressing medium alert.
+[2026-04-15 14:38:59] modules.decision_engine - INFO: Zone zone_1 in cooldown (38s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (39s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (40s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (40s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (40s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (40s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (40s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (40s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (41s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:01] modules.decision_engine - INFO: Zone zone_1 in cooldown (41s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:02] modules.decision_engine - INFO: Zone zone_1 in cooldown (41s / 300s). Suppressing medium alert.
+[2026-04-15 14:39:02] modules.decision_engine - INFO: Zone zone_1 in cooldown (41s / 300s). Suppressing medium alert.
+[2026-04-15 14:41:43] modules.decision_engine - INFO: Zone zone_1 in cooldown (202s / 300s). Suppressing medium alert.
+[2026-04-15 14:41:46] modules.decision_engine - INFO: Zone zone_1 in cooldown (205s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:49] modules.decision_engine - INFO: Zone zone_1 in cooldown (269s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:51] modules.decision_engine - INFO: Zone zone_1 in cooldown (270s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:52] modules.decision_engine - INFO: Zone zone_1 in cooldown (271s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (272s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:53] modules.decision_engine - INFO: Zone zone_1 in cooldown (272s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:58] modules.decision_engine - INFO: Zone zone_1 in cooldown (277s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:59] modules.decision_engine - INFO: Zone zone_1 in cooldown (278s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:59] modules.decision_engine - INFO: Zone zone_1 in cooldown (278s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:59] modules.decision_engine - INFO: Zone zone_1 in cooldown (278s / 300s). Suppressing medium alert.
+[2026-04-15 14:42:59] modules.decision_engine - INFO: Zone zone_1 in cooldown (279s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (279s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (279s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (279s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (279s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:00] modules.decision_engine - INFO: Zone zone_1 in cooldown (279s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:02] modules.decision_engine - INFO: Zone zone_1 in cooldown (281s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:05] modules.decision_engine - INFO: Zone zone_1 in cooldown (284s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:06] modules.decision_engine - INFO: Zone zone_1 in cooldown (285s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:06] modules.decision_engine - INFO: Zone zone_1 in cooldown (285s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:06] modules.decision_engine - INFO: Zone zone_1 in cooldown (285s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:06] modules.decision_engine - INFO: Zone zone_1 in cooldown (285s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:06] modules.decision_engine - INFO: Zone zone_1 in cooldown (286s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:06] modules.decision_engine - INFO: Zone zone_1 in cooldown (286s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:07] modules.decision_engine - INFO: Zone zone_1 in cooldown (286s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:07] modules.decision_engine - INFO: Zone zone_1 in cooldown (286s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:07] modules.decision_engine - INFO: Zone zone_1 in cooldown (286s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:07] modules.decision_engine - INFO: Zone zone_1 in cooldown (286s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:07] modules.decision_engine - INFO: Zone zone_1 in cooldown (287s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:07] modules.decision_engine - INFO: Zone zone_1 in cooldown (287s / 300s). Suppressing medium alert.
+[2026-04-15 14:43:08] modules.decision_engine - INFO: Zone zone_1 in cooldown (287s / 300s). Suppressing medium alert.

@@ -1,0 +1,92 @@
+# ============================================================
+# deployment/docker-compose.yml
+# PURPOSE: Run the entire platform with one command.
+# Starts: MongoDB + FastAPI Backend + Streamlit Dashboard
+#
+# HOW TO RUN:
+#   cd SmartCity_Emergency_Platform
+#   docker-compose -f deployment/docker-compose.yml up
+#
+# Then open:
+#   Dashboard: http://localhost:8501
+#   API docs:  http://localhost:8000/docs
+#   MongoDB:   localhost:27017
+# ============================================================
+
+version: "3.9"
+
+services:
+
+  # ── MongoDB Database ─────────────────────────────────────
+  mongodb:
+    image: mongo:7.0
+    container_name: smartcity_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: smart_city_emergency
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── MQTT Broker (for IoT alerts) ─────────────────────────
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: smartcity_mqtt
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
+
+  # ── FastAPI Backend ───────────────────────────────────────
+  api:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    container_name: smartcity_api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - MONGO_DB_NAME=smart_city_emergency
+      - MQTT_BROKER=mosquitto
+      - CONFIDENCE_THRESHOLD=0.65
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    command: python api/backend_api.py
+    volumes:
+      - ../models:/app/models
+      - ../logs:/app/logs
+
+  # ── Streamlit Dashboard ───────────────────────────────────
+  dashboard:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    container_name: smartcity_dashboard
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - MQTT_BROKER=mosquitto
+    depends_on:
+      - api
+    command: streamlit run modules/dashboard.py
+             --server.port 8501
+             --server.address 0.0.0.0
+             --browser.gatherUsageStats false
+    volumes:
+      - ../models:/app/models
+
+volumes:
+  mongo_data:
+    driver: local

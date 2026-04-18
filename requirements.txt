@@ -1,0 +1,42 @@
+# ============================================================
+# REQUIREMENTS.TXT
+# Install all these with: pip install -r requirements.txt
+# ============================================================
+
+# --- Web Dashboard ---
+streamlit==1.35.0          # Main UI framework
+plotly==5.22.0             # Charts and graphs
+
+# --- Computer Vision / Deep Learning ---
+opencv-python==4.10.0.84   # Camera reading, image processing
+numpy==1.26.4              # Array operations
+Pillow==10.3.0             # Image manipulation
+torch==2.3.0               # PyTorch deep learning
+torchvision==0.18.0        # Image models
+
+# --- Machine Learning ---
+scikit-learn==1.5.0        # Random Forest, preprocessing
+xgboost==2.0.3             # XGBoost gradient boosting
+joblib==1.4.2              # Save/load ML models
+pandas==2.2.2              # Data tables and CSV handling
+
+# --- API Backend ---
+fastapi==0.111.0           # REST API framework
+uvicorn==0.30.0            # API server
+python-multipart==0.0.9   # File upload support
+pydantic==2.7.1            # Data validation
+
+# --- Database ---
+pymongo==4.7.2             # MongoDB connection
+motor==3.4.0               # Async MongoDB
+
+# --- Alerts ---
+twilio==9.1.1              # SMS alerts
+# (email uses built-in smtplib - no install needed)
+paho-mqtt==2.1.0           # IoT/buzzer MQTT alerts
+
+# --- Utilities ---
+python-dotenv==1.0.1       # Load .env file
+requests==2.32.2           # HTTP requests
+schedule==1.2.2            # Background scheduling
+colorlog==6.8.2            # Colored console logs
